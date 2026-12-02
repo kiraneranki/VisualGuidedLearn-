@@ -1,0 +1,32 @@
+{
+  "video": "tos_3min.mov",
+  "change_points": 0,
+  "segments_kept": 1,
+  "grounding": [
+    {
+      "query": "a couple arguing on a bridge",
+      "start": 0.0,
+      "end": 180.0
+    },
+    {
+      "query": "a giant robot",
+      "start": 0.0,
+      "end": 180.0
+    },
+    {
+      "query": "scientists working at computers",
+      "start": 0.0,
+      "end": 180.0
+    },
+    {
+      "query": "an explosion",
+      "start": 0.0,
+      "end": 180.0
+    },
+    {
+      "query": "a man with a mechanical hand",
+      "start": 0.0,
+      "end": 180.0
+    }
+  ]
+}
