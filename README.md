@@ -50,3 +50,6 @@ Use `--transcript my.srt` to skip ASR, `--names-file names.txt` to force names t
 * The context-model coefficients are the article's defaults fitted on synthetic data. Label a few hundred
   events from your domain and refit before relying on p(harm).
 * Process only video you have the right to use. Outputs contain placeholders and anonymous track IDs only.
+
+## 5. Citation
+Kiran L.N. Eranki, Language-Guided Temporal Understanding of Long-Form and Streaming Video: A Mathematical Framework for Grounded Red-Team Evaluation across Three Use Cases. Discover Computing, 2027
