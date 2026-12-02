@@ -2,7 +2,8 @@
 # VisualGuidedLearn-# Run the article's pipeline on your own video
 
 ## 1. Install (Python 3.9+, ffmpeg on PATH)
-    python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
+    python -m venv .venv && source .venv/bin/activate      
+    # Windows: .venv\Scripts\activate
     pip install -r requirements.txt
 First run downloads CLIP ViT-B/32 (~600 MB) and the Whisper "small" model (~500 MB). A GPU helps; CPU works for videos of a few minutes.
 
